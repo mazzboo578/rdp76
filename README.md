@@ -1,15 +1,28 @@
-# 1) Initialiser le dépôt local
-mkdir mon-projet && cd mon-projet
-git init
+# <Nom du projet> 🚀
 
-# 2) Créer le README
-printf "# Mon Projet\n\n" > README.md
+<Une phrase qui résume clairement ce que fait ton projet et pour qui. Ex : “Une app qui aide les freelances à générer des devis en 30s.”>
 
-# 3) Commit initial
-git add README.md
-git commit -m "chore: add initial README"
+[![Made with](https://img.shields.io/badge/Built%20with-❤️-informational)](#)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
-# 4) Créer le dépôt sur GitHub (via l’UI) puis lier le remote
-git remote add origin https://github.com/<ton-user>/mon-projet.git
-git branch -M main
-git push -u origin main
+## ✨ Fonctionnalités clés
+- <Fonctionnalité 1 — bénéfice utilisateur>
+- <Fonctionnalité 2 — bénéfice utilisateur>
+- <Fonctionnalité 3 — bénéfice utilisateur>
+
+## 🖼️ Captures / Demo
+- Live : <URL de démo ou GitHub Pages>
+- Vidéo courte : <lien Loom/YouTube>
+- Screenshots : `docs/images/…`
+
+## 🚀 Démarrage rapide
+
+### Prérequis
+- <ex : Node.js 20, Docker, Python 3.11, etc.>
+
+### Installation
+```bash
+git clone https://github.com/<user>/<repo>.git
+cd <repo>
+<commande d'installation ex: npm install | pip install -r requirements.txt>
